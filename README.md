@@ -1,2 +1,2 @@
 # snake-game 
-# Just a simple arrowkey snake game
+An arrowkey snake game built in Python using Tkinter.
